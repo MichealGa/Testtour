@@ -31,27 +31,27 @@ viewer.addEventListener('panolens-container-change', () => {
 });
 // Multiple panoramas
 const panoramas = [
-  new PANOLENS.ImagePanorama("images/frontage.jpg"),
-  new PANOLENS.ImagePanorama("images/lobby1.jpg"),
-  new PANOLENS.ImagePanorama("images/elevator area.jpg"),
-  new PANOLENS.ImagePanorama("images/2ndfloor lobby.jpg"),
-  new PANOLENS.ImagePanorama("images/Play area.jpg"),
-  new PANOLENS.ImagePanorama("images/IT lab.jpg"),
-  new PANOLENS.ImagePanorama("images/chapel.jpg"),
-  new PANOLENS.ImagePanorama("images/bulldog exchange.jpg"),
-  new PANOLENS.ImagePanorama("images/hallway 3rdfloor.jpg"),
-  new PANOLENS.ImagePanorama("images/hallway 4th floor.jpg"),
-  new PANOLENS.ImagePanorama("images/Bar.jpg"),
-  new PANOLENS.ImagePanorama("images/library.jpg"),
-  new PANOLENS.ImagePanorama("images/no name.jpg"),
-  new PANOLENS.ImagePanorama("images/restaurant.jpg"),
-  new PANOLENS.ImagePanorama("images/Front office.jpg"),
-  new PANOLENS.ImagePanorama("images/Travel counter.jpg"),
-  new PANOLENS.ImagePanorama("images/Executive suite.jpg"),
-  new PANOLENS.ImagePanorama("images/standard suite.jpg"),
-  new PANOLENS.ImagePanorama("images/family suite.jpg"),
-  new PANOLENS.ImagePanorama("images/kitchen.jpg"),
-  new PANOLENS.ImagePanorama("images/demo kitchen.jpg"),
+  new PANOLENS.ImagePanorama("images/frontage.JPG"),
+  new PANOLENS.ImagePanorama("images/lobby1.JPG"),
+  new PANOLENS.ImagePanorama("images/elevator area.JPG"),
+  new PANOLENS.ImagePanorama("images/2ndfloor lobby.JPG"),
+  new PANOLENS.ImagePanorama("images/Play area.JPG"),
+  new PANOLENS.ImagePanorama("images/IT lab.JPG"),
+  new PANOLENS.ImagePanorama("images/chapel.JPG"),
+  new PANOLENS.ImagePanorama("images/bulldog exchange.JPG"),
+  new PANOLENS.ImagePanorama("images/hallway 3rdfloor.JPG"),
+  new PANOLENS.ImagePanorama("images/hallway 4th floor.JPG"),
+  new PANOLENS.ImagePanorama("images/Bar.JPG"),
+  new PANOLENS.ImagePanorama("images/library.JPG"),
+  new PANOLENS.ImagePanorama("images/no name.JPG"),
+  new PANOLENS.ImagePanorama("images/restaurant.JPG"),
+  new PANOLENS.ImagePanorama("images/Front office.JPG"),
+  new PANOLENS.ImagePanorama("images/Travel counter.JPG"),
+  new PANOLENS.ImagePanorama("images/Executive suite.JPG"),
+  new PANOLENS.ImagePanorama("images/standard suite.JPG"),
+  new PANOLENS.ImagePanorama("images/family suite.JPG"),
+  new PANOLENS.ImagePanorama("images/kitchen.JPG"),
+  new PANOLENS.ImagePanorama("images/demo kitchen.JPG"),
 ];
 
 panoramas.forEach(pano => viewer.add(pano));
@@ -519,4 +519,5 @@ spot43.position.set(6000, -400, 5000);
 spot43.addHoverText("4THFLR. HALLWAY");
 spot43.addEventListener("click", () => viewer.setPanorama(panoramas[9]));
 panoramas[20].add(spot43);
+
 styleAndAnimateInfospot(spot43);
